@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\erkan\OneDrive\Masaüstü\projevuebackend\housesbackend\housesbackend\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1067094681.index
+2053744993.index
